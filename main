@@ -1,3 +1,4 @@
+```javascript
 <meta charset="utf-8">
 <!-- ============================================================
      Дорожная карта + диаграмма Ганта — для макроса HTML в Confluence Data Center.
@@ -1220,3 +1221,4 @@ html[data-color-mode="dark"] #rmap{--ink:#dcdfe4;--muted:#9fadbc;--line:#38414a;
   }
 })();
 </script>
+```
